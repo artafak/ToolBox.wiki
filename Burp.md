@@ -1,8 +1,8 @@
-# BURP Suite    for Windows
+# BURP Suite for Windows
 
 ![](https://migsoft.ru/upload/iblock/066/lgw8eynipj7yky90we9arouef6esb0ts.png)  
 
-### STEP 1
+STEP 1
 **Go download Java JDK** (JDK Development Kit)
        
 **-->** [jdk-23_windows-x64_bin.exe](https://download.oracle.com/java/23/latest/jdk-23_windows-x64_bin.exe)    
@@ -13,7 +13,7 @@ _Download latest version on [oracle.com](https://www.oracle.com/java/technologie
 
 ***
 
-### STEP 2
+STEP 2
 **Download Burp Suite** 
 
 **--> latest version** [Burp Suite Community Edition](https://portswigger.net/burp/releases/download)   
