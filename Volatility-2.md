@@ -23,7 +23,7 @@ NB : Le PROFILE de l'image est important !
 `python2 vol.py imageinfo -f <fichier.dump>`     
 
 **Afficher les variables d'environnement**     
-`python2 vol.py --profile=Win10x64_19041 -f <fichier.dump> cmdline`    
+`python2 vol.py --profile=<PROFILE> -f <fichier.dump> cmdline`    
 
 **Analyser les processus**    
 `python2 vol.py --profile=<PROFILE> -f <fichier.dump> pslist`    
