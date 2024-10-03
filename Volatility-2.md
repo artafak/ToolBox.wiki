@@ -83,4 +83,7 @@ Le plus simple reste d'utiliser **REMnux**
 Username: remnux    
 Password: malware    
 
-Passer le clavier en français : `setxkbmap fr`
+Passer le clavier en français : `setxkbmap fr`    
+Changer le mot de passe root : `sudo passwd root`    
+
+Installer volatility 2
