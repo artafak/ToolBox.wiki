@@ -83,3 +83,4 @@ Le plus simple reste d'utiliser **REMnux**
 Username: remnux    
 Password: malware    
 
+Passer le clavier en français : `setxkbmap fr`
