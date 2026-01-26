@@ -28,3 +28,10 @@ Utiliser l'adresse **a@a.com**, **test@test.com**, **fake@fake.com**, **1@1.com*
 127.0.0.1  scorecardresearch.com     
 127.0.0.1  edge.microsoft.com     
 127.0.0.1  data.msn.com     
+
+
+**Installer Windows 11 hors ligne**
+
+Lorsque bloqué à l'étape du réseau, faire MAJ+F10  
+Exécuter la commande `OOBE\BYPASSNRO`  
+Windows redémarre. Il est maintenant possible de poursuivre l'installation     
